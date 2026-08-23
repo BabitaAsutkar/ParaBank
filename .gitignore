@@ -1,0 +1,21 @@
+# Build output
+target/
+
+# IDE files
+.classpath
+.project
+.settings/
+*.iml
+.idea/
+
+# Generated reports & logs
+reports/
+test-output/
+logs/
+
+# Failure screenshots
+screenshots/
+
+# OS files
+Thumbs.db
+.DS_Store
