@@ -502,6 +502,6 @@ Thumbs.db
 
 - 🔗 GitHub: [BabitaAsutkar](https://github.com/BabitaAsutkar)
 
----
 
-> _This framework is built for learning and demonstration purposes using [ParaBank by Parasoft](https://parabank.parasoft.com/parabank/index.htm) — a publicly available online banking demo._
+
+
